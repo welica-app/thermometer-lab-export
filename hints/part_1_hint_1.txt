@@ -1,0 +1,1 @@
+Take the record rec-410. Write its row from the lab's file on paper, and its row from the copy under it. Are the two rows the same?

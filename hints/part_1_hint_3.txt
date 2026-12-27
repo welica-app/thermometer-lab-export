@@ -1,0 +1,1 @@
+Look at the word float in load_records. What does Python make of the text "7.10" when it turns it into a number? Then look at test_old.py again. Which columns of the copy does it compare? And think of Amara: 2.500 says that the thermometer was read to a thousandth of a degree. 2.5 does not say that.

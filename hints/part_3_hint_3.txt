@@ -1,0 +1,1 @@
+Look at int in load_records. It does to a position what float did to a reading. Keep the text, and make a number only for the sorting: key=lambda record: int(record["position"]). If you sort the text itself, "10" comes before "2".

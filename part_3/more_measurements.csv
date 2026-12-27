@@ -1,0 +1,13 @@
+record_id,position,reading,label
+rec-501,01,0.00,Bench 1
+rec-502,02,0.10,Bench 1
+rec-503,03,100.00,Bench 2
+rec-504,04,99.90,Bench 2
+rec-505,05,4.50,Cold room
+rec-506,06,4.48,Cold room
+rec-507,07,21.30,Test room
+rec-508,08,21.35,Test room
+rec-509,09,-18.00,Freezer
+rec-510,10,-18.20,Freezer
+rec-511,11,37.00,Bench 3
+rec-512,12,37.05,Bench 3

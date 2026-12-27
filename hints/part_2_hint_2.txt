@@ -1,0 +1,1 @@
+Search the folder for the name load_records. For each place that uses it, ask: does this program copy the reading, or does it calculate with it?

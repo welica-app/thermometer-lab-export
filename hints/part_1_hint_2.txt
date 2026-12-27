@@ -1,0 +1,1 @@
+The program does three things: it reads the records, it sorts them and it writes them. Print the records after each step, and hold them against the lab's file. Take your print lines out again afterwards.

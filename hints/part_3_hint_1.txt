@@ -1,0 +1,1 @@
+Put the new file beside the first one, and compare them column by column. Is something written in a way that the first file does not have?

@@ -1,0 +1,1 @@
+Take one cell that is not the same, and follow it as you did in part 1. After a repair, always score the first file too. It can show you something that the new file cannot.

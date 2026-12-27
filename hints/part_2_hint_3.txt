@@ -1,0 +1,1 @@
+Keep the reading in load_records just as the lab wrote it, as text. A program that calculates can turn the text into a number itself, at the moment when it needs one.
